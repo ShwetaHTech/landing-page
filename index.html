@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ShopEasy Pro | PWA</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="style.css">
+  <meta name="theme-color" content="#1e90ff">
+  <link rel="apple-touch-icon" href="https://cdn-icons-png.flaticon.com/512/1041/1041884.png">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+  <h2>ShopEasy</h2>
+  <div class="cart">🛒 Cart: <span id="count">0</span></div>
+</header>
+
+<main>
+  <div class="hero">
+    <h1>Big Summer Sale!</h1>
+    <p>Up to 50% off on electronics</p>
+  </div>
+
+  <button class="btn-notify" id="notify-btn">🔔 Enable Sale Notifications</button>
+  <button id="install-btn" style="display:none; background: #4CAF50; color: white; border: none; padding: 12px; border-radius: 10px; width: 100%; margin-bottom: 20px; cursor: pointer; font-weight: 600;">📥 Install App for Offline Use</button>
+
+  <h3 style="margin-bottom:20px;">Featured Products</h3>
+
+  <div class="products">
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/1041/1041884.png" alt="Watch">
+      <h4>Pro Smart Watch</h4>
+      <p class="price">$199</p>
+      <button class="btn-add" onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/2921/2921822.png" alt="Headphones">
+      <h4>Wireless Beats</h4>
+      <p class="price">$299</p>
+      <button class="btn-add" onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/3039/3039403.png" alt="Laptop">
+      <h4>Gaming Laptop</h4>
+      <p class="price">$999</p>
+      <button class="btn-add" onclick="addToCart()">Add to Cart</button>
+    </div>
+
+    <div class="card">
+      <img src="https://cdn-icons-png.flaticon.com/512/3163/3163231.png" alt="Camera">
+      <h4>DSLR Camera</h4>
+      <p class="price">$550</p>
+      <button class="btn-add" onclick="addToCart()">Add to Cart</button>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <p>© 2025 ShopEasy PWA </p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
